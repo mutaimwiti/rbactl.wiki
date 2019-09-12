@@ -1,5 +1,3 @@
-### Quick start
-
 ##### Define permissions
 
 ```javascript
