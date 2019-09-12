@@ -1,5 +1,3 @@
-### Complete examples
-
 To wrap your head around the entire process carefully go through one or both examples:
 
 - [Mongo](examples/mongo)
