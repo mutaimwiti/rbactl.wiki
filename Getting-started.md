@@ -1,5 +1,3 @@
-### Getting started
-
 1. Install the library.
 
 2. Define application permissions.
