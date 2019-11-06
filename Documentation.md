@@ -829,4 +829,4 @@ app.put(
 ```
 
 > The `processArticleParam` middleware tries to get the article and bind it to the request object. It is documented on
-> the examples; [mongo](../examples/mongo/README.md#middleware) and [postgres](../examples/postgres/README.md#middleware).
+> the examples; [mongo](../examples/mongo/README.md#middleware) and [postgres](./../examples/postgres/README.md#middleware).
