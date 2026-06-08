@@ -1,7 +1,6 @@
 ## rbactl
 
-[![build](https://gitlab.com/mutaimwiti/rbactl/badges/master/build.svg)](https://gitlab.com/mutaimwiti/rbactl/pipelines)
-[![coverage](https://gitlab.com/mutaimwiti/rbactl/badges/master/coverage.svg)](https://gitlab.com/mutaimwiti/rbactl/commits/master)
+[![build](https://github.com/mutaimwiti/rbactl/actions/workflows/ci.yml/badge.svg)](https://github.com/mutaimwiti/rbactl/actions/workflows/ci.yml)
 [![version](https://img.shields.io/npm/v/rbactl.svg)](https://www.npmjs.com/package/rbactl)
 [![downloads](https://img.shields.io/npm/dm/rbactl.svg)](https://www.npmjs.com/package/rbactl)
 [![license](https://img.shields.io/npm/l/rbactl.svg)](https://www.npmjs.com/package/rbactl)
@@ -11,7 +10,7 @@ apps. The library embraces the unopinionated and minimalist approach of express 
 frameworks built on top of express. Your app decides how to store and retrieve roles (plus permissions) and the
 authentication logic. The library only comes in to simplify the process of building your authorization logic.
 
-> Repo : [GitLab](https://gitlab.com/mutaimwiti/rbactl) | [GitHub](https://github.com/mutaimwiti/rbactl)
+> Repo : [GitHub](https://github.com/mutaimwiti/rbactl) | [GitLab (mirror)](https://gitlab.com/mutaimwiti/rbactl)
 
 ### Installation
 
@@ -99,9 +98,9 @@ const permissions = parsePermissions({
 ```
 
 > See an actual example of this;
-> [mongo](../blob/master/examples/mongo/app/permissions.js) or [postgres](../blob/master/examples/postgres/app/permissions).
+> [mongo](https://github.com/mutaimwiti/rbactl/blob/develop/examples/mongo/src/permissions.js) or [postgres](https://github.com/mutaimwiti/rbactl/blob/develop/examples/postgres/src/permissions).
 >
-> See [permissions documentation](DOCUMENTATION.md#permissions).
+> See [permissions documentation](Documentation#permissions).
 
 ##### Define policies
 
@@ -135,9 +134,9 @@ const policies = {
 ```
 
 > See an actual example of this;
-> [mongo](../blob/master/examples/mongo/app/policies.js) or [postgres](../blob/master/examples/postgres/app/policies).
+> [mongo](https://github.com/mutaimwiti/rbactl/blob/develop/examples/mongo/src/policies.js) or [postgres](https://github.com/mutaimwiti/rbactl/blob/develop/examples/postgres/src/policies).
 >
-> See [policies documentation](DOCUMENTATION.md#policies).
+> See [policies documentation](Documentation#policies).
 
 ##### Define roles
 
@@ -165,7 +164,7 @@ const roles = [
 ```
 
 > See an actual example of this;
-> [mongo](../blob/master/examples/mongo/app/models/role.js) or [postgres](../blob/master/examples/postgres/app/models/role.js).
+> [mongo](https://github.com/mutaimwiti/rbactl/blob/develop/examples/mongo/src/models/role.js) or [postgres](https://github.com/mutaimwiti/rbactl/blob/develop/examples/postgres/src/models/role.js).
 
 ##### Define user permissions resolver
 
@@ -197,7 +196,7 @@ const User = {
 ```
 
 > See an actual example of this;
-> [mongo](../blob/master/examples/mongo/app/models/user.js) or [postgres](../blob/master/examples/postgres/app/models/user.js).
+> [mongo](https://github.com/mutaimwiti/rbactl/blob/develop/examples/mongo/src/models/user.js) or [postgres](https://github.com/mutaimwiti/rbactl/blob/develop/examples/postgres/src/models/user.js).
 
 ##### Define authentication middleware
 
@@ -217,8 +216,8 @@ const authenticate = async (req, res, next) => {
 ```
 
 > See an actual example of this;
-> [mongo](../blob/master/examples/mongo/app/middleware/authenticate.js) or
-> [postgres](../blob/master/examples/postgres/app/middleware/authenticate.js).
+> [mongo](https://github.com/mutaimwiti/rbactl/blob/develop/examples/mongo/src/middleware/authenticate.js) or
+> [postgres](https://github.com/mutaimwiti/rbactl/blob/develop/examples/postgres/src/middleware/authenticate.js).
 
 ##### Define authorization middleware - can
 
@@ -249,9 +248,9 @@ const can = createCan(
 ```
 
 > See an actual example of this;
-> [mongo](../blob/master/examples/mongo/app/middleware/can.js) or [postgres](../blob/master/examples/postgres/app/middleware/can.js).
+> [mongo](https://github.com/mutaimwiti/rbactl/blob/develop/examples/mongo/src/middleware/can.js) or [postgres](https://github.com/mutaimwiti/rbactl/blob/develop/examples/postgres/src/middleware/can.js).
 >
-> See [authorization documentation](DOCUMENTATION.md#authorization).
+> See [authorization documentation](Documentation#authorization).
 
 ##### Protect endpoints
 
@@ -271,16 +270,16 @@ app.post('/article/', authenticate, can('create', 'article'), () => {
 ```
 
 > See an actual example of this;
-> [mongo](../blob/master/examples/mongo/app/routes) or [postgres](../blob/master/examples/postgres/app/routes).
+> [mongo](https://github.com/mutaimwiti/rbactl/blob/develop/examples/mongo/src/routes) or [postgres](https://github.com/mutaimwiti/rbactl/blob/develop/examples/postgres/src/routes).
 
 ### Complete examples
 
 To wrap your head around the entire process carefully go through one or both examples:
 
-- [Mongo](../blob/master/examples/mongo)
-- [Postgres](../blob/master/examples/postgres)
+- [Mongo](https://github.com/mutaimwiti/rbactl/blob/develop/examples/mongo)
+- [Postgres](https://github.com/mutaimwiti/rbactl/blob/develop/examples/postgres)
 
-> These may still not make everything crystal clear. Go through the [documentation](DOCUMENTATION.md#documentation) to 
+> These may still not make everything crystal clear. Go through the [documentation](Documentation#documentation) to 
 > understand all key concepts.
 
 ### Licence
